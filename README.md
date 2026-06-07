@@ -41,15 +41,6 @@
 
 ---
 
-### 📊 Radar de Engenharia
-
-<div align="center">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=RafaelAFujii&show_icons=true&theme=dracula&include_all_commits=true&count_private=true"/>
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RafaelAFujii&layout=compact&theme=dracula"/>
-</div>
-
----
-
 ### 🤝 Vamos conectar?
 
 Se quiser debater sobre qualidade de software, estruturação de pipelines ou sobre como blindar entregas em produção, meus canais estão abertos:
